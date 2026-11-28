@@ -33,7 +33,7 @@ export const projects: Project[] = [
     description: 'Full-stack web application for the Institute of Applied Educational Psychology. Combines public site, blog, course system, and real-time collaborative workspaces.',
     category: 'web-development',
     tags: ['React', 'FastAPI', 'PostgreSQL', 'Docker', 'WebSockets', 'TailwindCSS'],
-    repo: 'https://github.com/jorgetzec/ipea-backend',
+    repo: '',
     demo: 'https://grupoipea.com',
     status: 'active',
     images: [],
@@ -283,7 +283,7 @@ Built with R and the WGCNA package. Includes example datasets, R scripts, and RS
     category: 'publications',
     tags: ['Organic Chemistry', 'Microwave Synthesis', 'Green Chemistry', 'Thiazoles'],
     repo: '',
-    demo: 'https://doi.org/10.1016/j.tetlet.2012.05.068',
+    demo: 'https://doi.org/10.1016/j.tetlet.2012.05.093',
     status: 'maintained',
     images: [],
     year: 2012,
@@ -366,7 +366,7 @@ Built with R and the WGCNA package. Includes example datasets, R scripts, and RS
     status: 'active',
     images: [],
     year: 2024,
-    details: `A professional Docker-based tool for downloading audio from YouTube videos and transcribing them to text using Google Speech Recognition. 
+    details: `A professional Docker-based tool for downloading audio from YouTube videos and transcribing them to text using Google Speech Recognition.
 
 Key Features:
 - **Resumable System**: If interrupted, the process picks up exactly where it left off, identifying completed segments to avoid redundant work.
@@ -375,4 +375,3 @@ Key Features:
 - **Containerized**: Fully Dockerized for easy deployment and consistent environments.`,
   },
 ];
-
